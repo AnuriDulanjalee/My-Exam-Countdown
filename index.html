@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Countdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">📚 Exam<span>Countdown</span></a>
+    <span class="tag">STAY READY · STAY FOCUSED</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">YOUR STUDY COMPANION</p>
+      <h1>Every day counts.<br><span>Make it your best.</span></h1>
+      <p class="sub">Keep your exams in sight and make every study session count.</p>
+    </section>
+
+    <section class="add-card">
+      <h2>Add a new exam</h2>
+      <form id="examForm">
+        <div class="form-grid">
+          <label>Exam name
+            <input id="examName" type="text" placeholder="e.g. Database Management" maxlength="60" required>
+          </label>
+          <label>Exam date
+            <input id="examDate" type="date" required>
+          </label>
+          <label>Exam time (optional)
+            <input id="examTime" type="time">
+          </label>
+        </div>
+        <button class="primary-btn" type="submit">＋ Add exam</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR SCHEDULE</p>
+          <h2>Upcoming exams</h2>
+        </div>
+        <span id="examCount" class="count">0 exams</span>
+      </div>
+      <div id="examList" class="exam-list"></div>
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">🗓️</div>
+        <h3>No exams added yet</h3>
+        <p>Add your first exam above and start planning ahead.</p>
+      </div>
+    </section>
+    <p class="tip">✨ Tip: A little progress every day leads to big results.</p>
+  </main>
+  <footer>Made for students · Your next goal starts today</footer>
+  <script src="script.js"></script>
+</body>
+</html>

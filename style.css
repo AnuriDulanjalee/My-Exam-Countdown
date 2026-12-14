@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  --ink: #202044;
+  --muted: #777894;
+  --purple: #6d5ce7;
+  --purple-dark: #5545cb;
+  --bg: #f6f5ff;
+  --line: #e9e7f5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: 'DM Sans', sans-serif;
+}
+.topbar {
+  height: 76px; padding: 0 max(7%, calc((100% - 1080px)/2));
+  display: flex; align-items: center; justify-content: space-between;
+  background: #fff; border-bottom: 1px solid var(--line);
+}
+.brand { font: 800 20px 'Manrope', sans-serif; color: var(--ink); text-decoration: none; }
+.brand span { color: var(--purple); }
+.tag, .eyebrow { color: var(--purple); font-size: 10px; font-weight: 700; letter-spacing: 1.8px; }
+.container { width: min(900px, 90%); margin: 0 auto; }
+.intro { padding: 55px 0 34px; }
+.intro h1 { margin: 10px 0; font: 800 clamp(34px, 6vw, 52px)/1.13 'Manrope', sans-serif; letter-spacing: -2px; }
+.intro h1 span { color: var(--purple); }
+.sub { color: var(--muted); margin: 14px 0 0; }
+.add-card {
+  background: white; padding: 26px; border: 1px solid var(--line);
+  border-radius: 18px; box-shadow: 0 12px 35px #33258a0a;
+}
+h2 { font: 700 20px 'Manrope', sans-serif; margin: 0 0 20px; }
+.form-grid { display: grid; grid-template-columns: 1.5fr 1fr 0.8fr; gap: 14px; }
+label { display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 700; color: #555574; }
+.optional { color: #9999ad; font-weight: 400; }
+input {
+  width: 100%; min-width: 0; padding: 12px 13px; border: 1px solid #e4e2ef;
+  border-radius: 9px; background: #fcfbff; color: var(--ink); font: 14px 'DM Sans', sans-serif;
+  outline: none;
+}
+input:focus { border-color: var(--purple); box-shadow: 0 0 0 3px #6d5ce71a; }
+.primary-btn {
+  margin-top: 18px; padding: 12px 20px; border: 0; border-radius: 9px;
+  color: white; background: var(--purple); font: 700 13px 'DM Sans', sans-serif;
+  cursor: pointer; transition: .2s;
+}
+.primary-btn:hover { background: var(--purple-dark); transform: translateY(-1px); }
+.list-section { padding: 42px 0 10px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; }
+.section-heading h2 { margin: 6px 0 0; font-size: 25px; }
+.count { padding: 7px 12px; border-radius: 30px; background: #ece9ff; color: var(--purple); font-size: 12px; font-weight: 700; }
+.exam-list { display: grid; gap: 12px; margin-top: 20px; }
+.exam-card {
+  display: flex; align-items: center; gap: 17px; padding: 18px;
+  background: white; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 6px 20px #33258a08;
+}
+.date-box { flex: 0 0 58px; height: 62px; display: grid; place-content: center; text-align: center; border-radius: 11px; background: #f0edff; color: var(--purple); }
+.date-box strong { font: 800 22px 'Manrope', sans-serif; line-height: 1; }
+.date-box span { font-size: 10px; font-weight: 700; text-transform: uppercase; margin-top: 4px; }
+.exam-info { flex: 1; min-width: 0; }
+.exam-info h3 { margin: 0 0 5px; font: 700 15px 'Manrope', sans-serif; overflow-wrap: anywhere; }
+.exam-info p { margin: 0; color: var(--muted); font-size: 12px; }
+.remaining { min-width: 90px; text-align: right; }
+.remaining strong { display: block; color: var(--purple); font: 800 19px 'Manrope', sans-serif; }
+.remaining span { color: var(--muted); font-size: 10px; }
+.delete-btn { border: 0; background: #fff0f1; color: #d65368; padding: 9px 11px; border-radius: 8px; cursor: pointer; font-weight: 700; }
+.delete-btn:hover { background: #ffe0e4; }
+.empty-state { text-align: center; padding: 40px 15px; margin-top: 20px; border: 1px dashed #d8d4ed; border-radius: 14px; color: var(--muted); }
+.empty-icon { font-size: 30px; }
+.empty-state h3 { color: var(--ink); margin: 10px 0 5px; font: 700 16px 'Manrope', sans-serif; }
+.empty-state p { margin: 0; font-size: 13px; }
+.tip { margin: 28px 0 45px; text-align: center; color: var(--muted); font-size: 12px; }
+footer { padding: 20px; text-align: center; color: #9998ae; background: white; font-size: 11px; }
+@media (max-width: 650px) {
+  .topbar { height: 64px; padding: 0 5%; }
+  .tag { display: none; }
+  .intro { padding: 42px 0 27px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .add-card { padding: 20px; }
+  .exam-card { gap: 10px; padding: 13px; }
+  .remaining { min-width: 65px; }
+  .remaining strong { font-size: 16px; }
+  .delete-btn { padding: 8px; font-size: 11px; }
+}
